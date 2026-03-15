@@ -805,3 +805,10 @@ Modules with OS requirements (e.g., Intelligence requires macOS 26+) are automat
 ## License
 
 MIT
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-15
